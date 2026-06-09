@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  /* Inter for UI, Source Serif 4 for headings, Mukta Mahee covers Gurmukhi (ਪੰਜਾਬੀ) */
+  --font-sans: "Inter", "Mukta Mahee", "Segoe UI", system-ui, sans-serif;
+  --font-serif: "Source Serif 4", "Mukta Mahee", Georgia, serif;
+
+  /* Warm, paper-like palette */
+  --color-paper: #faf9f5;
+  --color-ivory: #f0eee6;
+  --color-ink: #1f1e1d;
+  --color-mute: #63615c;
+  --color-faint: #9b9892;
+  --color-line: #e8e6dd;
+  /* Brand colors sampled from the Excellent Solar logo */
+  --color-clay: #9c213b;
+  --color-clay-dark: #7c1a2f;
+  --color-clay-soft: #f7e9ec;
+  --color-gold: #f2b93b;
+  --color-moss: #5f7e5a;
+  --color-moss-soft: #ecf1e8;
+}
